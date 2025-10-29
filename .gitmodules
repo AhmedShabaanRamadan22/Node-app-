@@ -1,0 +1,3 @@
+[submodule "k8s-multipass-setup"]
+	path = k8s-multipass-setup
+	url = git@github.com:it-rakaya/k8s-multipass-setup.git
